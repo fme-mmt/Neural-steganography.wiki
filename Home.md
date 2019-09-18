@@ -7,7 +7,6 @@ Welcome to the Neural-steganography wiki!
 * [The GitHub repository](https://github.com/harvardnlp/NeuralSteganography) for the paper of Ziegler et al. 
 Includes a link to the live demo.
 
-* Pytorch transformers [repository](https://github.com/huggingface/pytorch-transformers) collects pre-trained models for Natural Language Processing (including GPT-2)
+* Pytorch transformers [repository](https://github.com/huggingface/pytorch-transformers) collects pre-trained models for Natural Language Processing (including GPT-2). There is a [demo](https://transformer.huggingface.co) that auto-completes your text using different models.
 
 * [Link](https://observablehq.com/d/26101b1a6816711f) to the Presentation of the problem.
-
