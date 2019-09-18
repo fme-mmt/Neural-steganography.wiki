@@ -2,4 +2,4 @@ Welcome to the Neural-steganography wiki!
 
 ## Some refs:
 
-* [Better language models](https://openai.com/blog/better-language-models/)
+* [This](https://openai.com/blog/better-language-models/) is the companion to the paper _Language Models are Unsupervised Multitask Learners_ about GPT-2.
