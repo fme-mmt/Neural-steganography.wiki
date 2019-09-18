@@ -10,3 +10,7 @@ Includes a link to the live demo.
 * Pytorch transformers [repository](https://github.com/huggingface/pytorch-transformers) collects pre-trained models for Natural Language Processing (including GPT-2). There is a [demo](https://transformer.huggingface.co) that auto-completes your text using different models and [[some examples]].
 
 * [Link](https://observablehq.com/d/26101b1a6816711f) to the Presentation of the problem.
+
+## Online Python notebooks
+
+* [GPT-2 transformer](https://colab.research.google.com/drive/1fZYxyfBDe9WpdGpk_ZBGl17DGrNUCBV0)
