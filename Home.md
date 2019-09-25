@@ -11,13 +11,13 @@ Includes a link to the live demo.
 
 * [Link](https://observablehq.com/d/26101b1a6816711f) to the Presentation of the problem.
 
-* [Link](https://guides.github.com/activities/hello-world/) easy github first steps tutorial
+* [Link](https://guides.github.com/activities/hello-world/) to an easy github first steps tutorial
 
 
 ## Online Python notebooks
 
 * [GPT-2 transformer](https://colab.research.google.com/drive/1fZYxyfBDe9WpdGpk_ZBGl17DGrNUCBV0)
-* [[Experiments in Google collab]]
+* [[Experiments in Google colab]]
 
 ## Other
 
