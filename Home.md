@@ -11,7 +11,12 @@ Includes a link to the live demo.
 
 * [Link](https://observablehq.com/d/26101b1a6816711f) to the Presentation of the problem.
 
+
 ## Online Python notebooks
 
 * [GPT-2 transformer](https://colab.research.google.com/drive/1fZYxyfBDe9WpdGpk_ZBGl17DGrNUCBV0)
 * [[Experiments in Google collab]]
+
+## Other
+
+* [[PyTorch library]]
