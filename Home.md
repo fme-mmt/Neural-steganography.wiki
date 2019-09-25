@@ -13,6 +13,8 @@ Includes a link to the live demo.
 
 * [Link](https://guides.github.com/activities/hello-world/) to an easy github first steps tutorial
 
+* [Link](https://www.sololearn.com/Course/Python/) to an easy Python first steps tutorial (like Duolingo).
+
 
 ## Online Python notebooks
 
