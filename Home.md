@@ -11,6 +11,8 @@ Includes a link to the live demo.
 
 * [Link](https://observablehq.com/d/26101b1a6816711f) to the Presentation of the problem.
 
+* [Link](https://guides.github.com/activities/hello-world/) easy github first steps tutorial
+
 
 ## Online Python notebooks
 
