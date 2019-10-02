@@ -25,5 +25,4 @@ Includes a link to the live demo.
 
 * [[PyTorch library]]
 
-* [Link] 
-(https://quick-geek.github.io/articles/440564/index.html) super easy tutorial how to run GPT2 in google colab /Gosia
+* [Link] (https://quick-geek.github.io/articles/440564/index.html) super easy tutorial how to run GPT2 in google colab /Gosia
