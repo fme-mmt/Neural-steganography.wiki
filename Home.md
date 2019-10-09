@@ -16,6 +16,11 @@ Includes a link to the live demo.
 * [Link](https://www.sololearn.com/Course/Python/) to an easy Python first steps tutorial (like Duolingo).
 
 
+## Corpora
+
+Sources for [[text samples]] in different languages. 
+
+
 ## Online Python notebooks
 
 * [GPT-2 transformer](https://colab.research.google.com/drive/1fZYxyfBDe9WpdGpk_ZBGl17DGrNUCBV0)
