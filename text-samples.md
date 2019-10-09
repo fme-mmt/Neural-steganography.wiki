@@ -1,1 +1,1 @@
-* [Sketch engine](https://www.sketchengine.eu)
+* [Sketch engine](https://www.sketchengine.eu): Needs you to register for a **Trial account**. You can try it. It's free and contains many languages and topics.
