@@ -33,3 +33,5 @@ Sources for [[text samples]] in different languages.
 * [Link](https://quick-geek.github.io/articles/440564/index.html) super easy tutorial how to run GPT2 in google colab /Gosia
 
 * [Markovify](https://github.com/jsvine/markovify/blob/master/README.md): A Markov chain generator.
+
+* [Presidential Existentialism](https://mobile.twitter.com/deep_potus) " deep neural net that utters deep tweets with the fury of President Trump and the word smithing of dead philosophers' tales"
