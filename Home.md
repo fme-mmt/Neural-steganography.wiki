@@ -26,6 +26,13 @@ Sources for [[text samples]] in different languages.
 * [GPT-2 transformer](https://colab.research.google.com/drive/1fZYxyfBDe9WpdGpk_ZBGl17DGrNUCBV0)
 * [[Experiments in Google colab]]
 
+
+## For the final presentation
+
+You can expand the **Manim animation** that you can find at [manimlab](https://www.eulertour.com), under
+
+_Shared projects_, and then _arithmetic wheel_.
+
 ## Other
 
 * [[PyTorch library]]
